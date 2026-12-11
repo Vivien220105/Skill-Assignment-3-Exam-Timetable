@@ -8,12 +8,13 @@ Builds a clash-free Year 12 exam timetable from an Excel workbook with the sheet
 | `timetable_v1.py` | The four parts (Exam, Student, Room, Slot), loading the Excel data, finding clashes |
 | `timetable_v2.py` | Quick checks: every exam fits a room and a slot, place counting, groups of clashing exams vs. slots |
 | `timetable_v3.py` | Backtracking search (fewest options first), verification, timetable output or failure report |
+| `timetable_v4.py` | Adapted to the real workbook: reads its exact column names, checks the sheets agree with each other, prints date and start time |
 
 ## Run
 
 ```bash
 pip install pandas openpyxl
-python timetable_v3.py exam_data.xlsx
+python timetable_v4.py SA3_Case5_ExamTimetable.xlsx
 ```
 
 The timetable is printed by day, session and room and saved to `timetable_output.xlsx`.
